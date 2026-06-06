@@ -1,0 +1,34 @@
+
+name	definition	description	input-parameter	output-parameter
+"mini_OrthogonalQuality"	"Minimum(OrthogonalQuality,['fluid'])"	""	#f	#t
+"cell_count"	"Count(['fluid'])"	""	#f	#t
+"cdp_windshield"	"cd_windshield - cdf_windshield"	""	#f	#f
+"cdp_vehicleothers"	"cd_vehicleothers - cdf_vehicleothers"	""	#f	#f
+"cdp_underbody"	"cd_underbody - cdf_underbody"	""	#f	#f
+"cdp_trunklid"	"cd_trunklid - cdf_trunklid"	""	#f	#f
+"cdp_tire2"	"cd_tire2 - cdf_tire2"	""	#f	#f
+"cdp_tire1"	"cd_tire1 - cdf_tire1"	""	#f	#f
+"cdp_sidewindow"	"cd_sidewindow - cdf_sidewindow"	""	#f	#f
+"cdp_roof"	"cd_roof - cdf_roof"	""	#f	#f
+"cdp_rearwindow"	"cd_rearwindow - cdf_rearwindow"	""	#f	#f
+"cdp_rearunderbodydiffuser"	"cd_rearunderbodydiffuser - cdf_rearunderbodydiffuser"	""	#f	#f
+"cdp_rearendpanel"	"cd_rearendpanel - cdf_rearendpanel"	""	#f	#f
+"cdp_hood"	"cd_hood - cdf_hood"	""	#f	#f
+"cdp_bumper"	"cd_bumper - cdf_bumper"	""	#f	#f
+"cdp_bodyside"	"cd_bodyside - cdf_bodyside"	""	#f	#f
+"cdp"	"cd - cdf"	""	#f	#f
+"cdf_windshield"	"AreaInt(WallShearStressVector.x, ['wall_windshield']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_vehicleothers"	"AreaInt(WallShearStressVector.x, ['wall_vehicleothers']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_underbody"	"AreaInt(WallShearStressVector.x, ['wall_underbody']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_trunklid"	"AreaInt(WallShearStressVector.x, ['wall_trunklid']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_tire2"	"AreaInt(WallShearStressVector.x, ['wall_tire2']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_tire1"	"AreaInt(WallShearStressVector.x, ['wall_tire1']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_sidewindow"	"AreaInt(WallShearStressVector.x, ['wall_sidewindow']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_roof"	"AreaInt(WallShearStressVector.x, ['wall_roof']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_rearwindow"	"AreaInt(WallShearStressVector.x, ['wall_rearwindow']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_rearunderbodydiffuser"	"AreaInt(WallShearStressVector.x, ['wall_rearunderbodydiffuser']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_rearendpanel"	"AreaInt(WallShearStressVector.x, ['wall_rearendpanel']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_hood"	"AreaInt(WallShearStressVector.x, ['wall_hood']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_bumper"	"AreaInt(WallShearStressVector.x, ['wall_bumper']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf_bodyside"	"AreaInt(WallShearStressVector.x, ['wall_bodyside']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
+"cdf"	"AreaInt(WallShearStressVector.x, ['wall_bodyside', 'wall_bumper', 'wall_hood', 'wall_rearendpanel', 'wall_rearunderbodydiffuser', 'wall_rearwindow', 'wall_roof', 'wall_sidewindow', 'wall_trunklid', 'wall_underbody', 'wall_windshield', 'wall_vehicleothers', 'wall_tire1', 'wall_tire2']) / (0.5 * 1.225 [kg/m^3] * 0.928 [m^2] * u_in**2)"	""	#f	#f
